@@ -1,0 +1,7 @@
+# sarcasticpink13.github.io - applies to the whole host (root page, /gyeol-test/ and every other project path).
+# Nothing is disallowed on purpose: the preview (/gyeol-preview/) and the old-address redirect (/personality-test/)
+# carry <meta name="robots" content="noindex">, and crawlers must be able to fetch a page to see its noindex.
+User-agent: *
+Allow: /
+
+Sitemap: https://sarcasticpink13.github.io/sitemap.xml
